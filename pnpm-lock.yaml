@@ -16,22 +16,22 @@ importers:
         version: 2.1.1
       framer-motion:
         specifier: ^12.5.0
-        version: 12.5.0(react-dom@19.0.1(react@19.0.1))(react@19.0.1)
+        version: 12.5.0(react-dom@19.0.3(react@19.0.3))(react@19.0.3)
       next:
         specifier: 15.2.8
-        version: 15.2.8(react-dom@19.0.1(react@19.0.1))(react@19.0.1)
+        version: 15.2.8(react-dom@19.0.3(react@19.0.3))(react@19.0.3)
       react:
-        specifier: 19.0.1
-        version: 19.0.1
+        specifier: 19.0.3
+        version: 19.0.3
       react-dom:
-        specifier: 19.0.1
-        version: 19.0.1(react@19.0.1)
+        specifier: 19.0.3
+        version: 19.0.3(react@19.0.3)
       react-icons:
         specifier: ^5.5.0
-        version: 5.5.0(react@19.0.1)
+        version: 5.5.0(react@19.0.3)
       react-markdown:
         specifier: ^10.1.0
-        version: 10.1.0(@types/react@19.0.12)(react@19.0.1)
+        version: 10.1.0(@types/react@19.0.12)(react@19.0.3)
       tailwind-merge:
         specifier: ^3.0.2
         version: 3.0.2
@@ -1627,10 +1627,10 @@ packages:
   queue-microtask@1.2.3:
     resolution: {integrity: sha512-NuaNSa6flKT5JaSYQzJok04JzTL1CA6aGhv5rfLW3PgqA+M2ChpZQnAC8h8i4ZFkBS8X5RqkDBHA7r4hej3K9A==}
 
-  react-dom@19.0.1:
-    resolution: {integrity: sha512-3TJg51HSbJiLVYCS6vWwWsyqoS36aGEOCmtLLHxROlSZZ5Bk10xpxHFbrCu4DdqgR85DDc9Vucxqhai3g2xjtA==}
+  react-dom@19.0.3:
+    resolution: {integrity: sha512-a7ezLfxibhu6fZBVLwy6WEd3Jn/4H8JYVO8K8GtBfRf1Pl+ox7KFoMCzAGlxLZUXo0t44YZShzhhoDH3yMVdxQ==}
     peerDependencies:
-      react: ^19.0.1
+      react: ^19.0.3
 
   react-icons@5.5.0:
     resolution: {integrity: sha512-MEFcXdkP3dLo8uumGI5xN3lDFNsRtrjbOEKDLD7yv76v4wpnEq2Lt2qeHaQOr34I/wPN3s3+N08WkQ+CW37Xiw==}
@@ -1646,8 +1646,8 @@ packages:
       '@types/react': '>=18'
       react: '>=18'
 
-  react@19.0.1:
-    resolution: {integrity: sha512-nVRaZCuEyvu69sWrkdwjP6QY57C+lY+uMNNMyWUFJb9Z/JlaBOQus7mSMfGYsblv7R691u6SSJA/dX9IRnyyLQ==}
+  react@19.0.3:
+    resolution: {integrity: sha512-owzQanTgpB8GF7pVL6mUwZZyhKzFePi9++GkFk54i9PRU0jq+z7v9Mwg7PAZJYCiYl5YwcyQGGq5/PLkesd8nw==}
     engines: {node: '>=0.10.0'}
 
   reflect.getprototypeof@1.0.10:
@@ -3015,14 +3015,14 @@ snapshots:
     dependencies:
       is-callable: 1.2.7
 
-  framer-motion@12.5.0(react-dom@19.0.1(react@19.0.1))(react@19.0.1):
+  framer-motion@12.5.0(react-dom@19.0.3(react@19.0.3))(react@19.0.3):
     dependencies:
       motion-dom: 12.5.0
       motion-utils: 12.5.0
       tslib: 2.8.1
     optionalDependencies:
-      react: 19.0.1
-      react-dom: 19.0.1(react@19.0.1)
+      react: 19.0.3
+      react-dom: 19.0.3(react@19.0.3)
 
   function-bind@1.1.2: {}
 
@@ -3639,7 +3639,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next@15.2.8(react-dom@19.0.1(react@19.0.1))(react@19.0.1):
+  next@15.2.8(react-dom@19.0.3(react@19.0.3))(react@19.0.3):
     dependencies:
       '@next/env': 15.2.8
       '@swc/counter': 0.1.3
@@ -3647,9 +3647,9 @@ snapshots:
       busboy: 1.6.0
       caniuse-lite: 1.0.30001707
       postcss: 8.4.31
-      react: 19.0.1
-      react-dom: 19.0.1(react@19.0.1)
-      styled-jsx: 5.1.6(react@19.0.1)
+      react: 19.0.3
+      react-dom: 19.0.3(react@19.0.3)
+      styled-jsx: 5.1.6(react@19.0.3)
     optionalDependencies:
       '@next/swc-darwin-arm64': 15.2.5
       '@next/swc-darwin-x64': 15.2.5
@@ -3783,18 +3783,18 @@ snapshots:
 
   queue-microtask@1.2.3: {}
 
-  react-dom@19.0.1(react@19.0.1):
+  react-dom@19.0.3(react@19.0.3):
     dependencies:
-      react: 19.0.1
+      react: 19.0.3
       scheduler: 0.25.0
 
-  react-icons@5.5.0(react@19.0.1):
+  react-icons@5.5.0(react@19.0.3):
     dependencies:
-      react: 19.0.1
+      react: 19.0.3
 
   react-is@16.13.1: {}
 
-  react-markdown@10.1.0(@types/react@19.0.12)(react@19.0.1):
+  react-markdown@10.1.0(@types/react@19.0.12)(react@19.0.3):
     dependencies:
       '@types/hast': 3.0.4
       '@types/mdast': 4.0.4
@@ -3803,7 +3803,7 @@ snapshots:
       hast-util-to-jsx-runtime: 2.3.6
       html-url-attributes: 3.0.1
       mdast-util-to-hast: 13.2.0
-      react: 19.0.1
+      react: 19.0.3
       remark-parse: 11.0.0
       remark-rehype: 11.1.1
       unified: 11.0.5
@@ -3812,7 +3812,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  react@19.0.1: {}
+  react@19.0.3: {}
 
   reflect.getprototypeof@1.0.10:
     dependencies:
@@ -4075,10 +4075,10 @@ snapshots:
     dependencies:
       inline-style-parser: 0.2.4
 
-  styled-jsx@5.1.6(react@19.0.1):
+  styled-jsx@5.1.6(react@19.0.3):
     dependencies:
       client-only: 0.0.1
-      react: 19.0.1
+      react: 19.0.3
 
   supports-color@7.2.0:
     dependencies:
