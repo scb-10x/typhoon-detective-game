@@ -1,5 +1,9 @@
 # Typhoon Detective Game
 
+**This repository is archived and released as-is. If you’re interested in this work, please contact us.**
+
+---
+
 ## Introduction
 
 [Typhoon Detective Game](https://detective.apps.opentyphoon.ai) is an interactive mystery-solving experience where players take on the role of a detective to solve dynamically generated cases. Through examining evidence, interviewing suspects, and piecing together clues, players must identify the culprit and solve the mystery.
